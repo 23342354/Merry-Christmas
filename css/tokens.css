@@ -20,6 +20,6 @@
 /* 2. Semantic */
 :root{--bg:var(--paper-100); --bar-bg:var(--paper-50); --text:var(--ink-700); --text-strong:var(--ink-900); --text-muted:var(--ink-500); --accent:var(--red); --accent-dark:var(--red-dark); --string:var(--umber)}
 /* 3. Component */
-:root{--bar-h:56px; --read-size:15px}
+:root{--bar-h:56px; --read-width:1000px; --read-size:15px}
 [data-size="1"]{--read-size:17px}
 [data-size="2"]{--read-size:19px}
