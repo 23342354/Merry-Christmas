@@ -1,17 +1,18 @@
 /* 1. Primitive: 빨강이 중심, 샴페인 골드가 받치고 초록과 로고의 하늘색은 포인트 */
 @font-face{font-family:"April16th Promise";src:url("../assets/April16thTTF-Promise.ttf") format("truetype");font-display:swap}
 :root{
-  --paper-50:#fbf9f5; --paper-100:#f6f2eb; --paper-300:#ddd4c6;
+  --paper-50:#fbf9f5; --paper-100:#f6f2eb;
   --ink-900:#2b2c2d; --ink-700:#434547; --ink-500:#666a6d;
-  --red:#a31a24; --red-dark:#74101a; --champagne:#d2b888; --blue:#95b3d6;
-  --green:#2f4a3a; --umber:#4f4739; --gold:#bd9450;
+  --red:#a31a24; --red-dark:#74101a;
+  --umber:#4f4739;
   --font-title:"April16th Promise","Gowun Batang",serif;
   --font-body:"Gowun Batang","Nanum Myeongjo","Batang",serif;
+  --fs-sm:16px; --fs-lg:30px; --fs-xl:48px; --fs-2xl:72px;
   --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-6:24px; --sp-8:32px; --sp-12:48px; --sp-16:64px; --sp-24:96px;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 /* 2. Semantic */
-:root{--bg:var(--paper-100); --bar-bg:var(--paper-50); --text:var(--ink-700); --text-strong:var(--ink-900); --text-muted:var(--ink-500); --accent:var(--red); --accent-dark:var(--red-dark); --line:var(--paper-300); --string:var(--umber)}
+:root{--bg:var(--paper-100); --bar-bg:var(--paper-50); --text:var(--ink-700); --text-strong:var(--ink-900); --text-muted:var(--ink-500); --accent:var(--red); --accent-dark:var(--red-dark); --string:var(--umber)}
 /* 3. Component */
 :root{--bar-h:56px; --read-size:17px}
 [data-size="1"]{--read-size:19px}
