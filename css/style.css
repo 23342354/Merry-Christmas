@@ -72,7 +72,8 @@ h1:focus{outline:none}
 .title{margin-bottom:var(--sp-16);text-align:center}
 .title .logo{width:150px;margin:0 auto var(--sp-4)}
 h1{color:var(--accent);font:400 var(--fs-xl)/1 var(--font-title)}
-.page p{line-height:2}
+/* 양쪽 정렬: 어절 사이가 벌어지지 않게 글자 단위로 줄을 바꾸고 남는 폭은 글자 사이에 고르게 나눈다 */
+.page p{line-height:2;text-align:justify;text-justify:inter-character;word-break:normal}
 .page p.n{text-indent:1em}
 .page p.d{color:var(--text-strong)}
 .page p.gap{margin-top:1.7em}
