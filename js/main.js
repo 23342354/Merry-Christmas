@@ -1,9 +1,9 @@
 {
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const root=document.documentElement, landing=$('.landing'), story=$('.story'), tag=$('.tag'), sheet=$('.sheet'), resume=$('.resume');
+const root=document.documentElement, landing=$('.landing'), story=$('.story'), tag=$('.open'), resume=$('.resume');
 const calm=matchMedia('(prefers-reduced-motion: reduce)');
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
-const paras=$$('.page p[id]'), scenes=$$('.page section'), links=$$('.bar li a'), shots=$$('.photos img');
+const paras=$$('.page p[id]'), scenes=$$('.page section'), links=$$('.bar li a');
 let timer=0;
 history.scrollRestoration='manual';
 
@@ -24,11 +24,8 @@ const close=()=>{
 const open=target=>{
   if(root.dataset.view==='opening'){show(target);return}
   history.pushState({opened:true},'','#story');
-  const b=tag.getBoundingClientRect();
-  for(const [k,v] of [['--t',b.top],['--r',innerWidth-b.right],['--b',innerHeight-b.bottom],['--l',b.left]])sheet.style.setProperty(k,Math.max(0,v)+'px');
-  sheet.getBoundingClientRect();
   root.dataset.view='opening';
-  timer=setTimeout(()=>show(target),calm.matches?0:900);
+  timer=setTimeout(()=>show(target),calm.matches?0:720);
 };
 const leave=()=>{if(history.state?.opened)history.back(); else{history.replaceState(null,'',location.pathname+location.search);close()}};
 const sync=()=>{const h=location.hash.slice(1); if(!h){close();return} show(h==='story'?null:document.getElementById(h))};
@@ -38,15 +35,14 @@ $$('[data-leave]').forEach(b=>b.addEventListener('click',leave));
 addEventListener('popstate',sync);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&root.dataset.view==='story')leave()});
 
-/* 읽은 만큼 리본이 내려오고, 장면에 맞춰 사진이 바뀐다 */
+/* 읽은 장면만큼 구슬이 꿰어진다 */
 let queued=false;
 const track=()=>{
   queued=false;
   if(root.dataset.view!=='story')return;
-  const p=Math.min(1,scrollY/Math.max(1,root.scrollHeight-innerHeight)); root.style.setProperty('--p',p.toFixed(4));
+  const p=scrollY/Math.max(1,root.scrollHeight-innerHeight);
   let now=0; scenes.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.45)now=i});
-  links.forEach((a,i)=>i===now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
-  shots.forEach(im=>im.classList.toggle('on',im.dataset.name===scenes[now].dataset.bg));
+  links.forEach((a,i)=>{a.parentNode.classList.toggle('on',i<=now); i===now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
   let lo=0,hi=paras.length-1; while(lo<hi){const m=(lo+hi)>>1; if(paras[m].getBoundingClientRect().bottom>70)hi=m; else lo=m+1}
   store.set('star:at',p>.995?0:lo);
 };

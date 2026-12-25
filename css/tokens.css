@@ -1,19 +1,17 @@
-/* 1. Primitive */
+/* 1. Primitive: 가랜드와 로고에서 온 색 */
 :root{
-  --white:#ffffff; --snow:#f3f6f4;
-  --fir-900:#0f2a20; --fir-700:#1f4636; --fir-500:#54705f; --fir-200:#cfdad3;
-  --berry-600:#b0121f; --berry-700:#8c0c17;
-  --font:"Noto Serif KR","Nanum Myeongjo","Batang",serif;
-  --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-6:24px; --sp-8:32px; --sp-12:48px; --sp-16:64px; --sp-24:96px; --sp-32:128px;
-  --ease:cubic-bezier(.7,0,.15,1);
+  --paper-50:#fbf9f5; --paper-100:#f6f2eb; --paper-300:#ddd4c6;
+  --ink-900:#33211d; --ink-700:#4d3a34; --ink-500:#786259;
+  --crimson:#a50b1e; --crimson-dark:#7a0817; --pink:#f2b8b6; --ice:#cddaf0; --peri:#9195c7;
+  --olive:#7d7b3d; --green:#203417; --brown:#784a33; --tan:#c98f6b;
+  --font-title:"Grandiflora One","Gowun Batang",serif;
+  --font-body:"Gowun Batang","Nanum Myeongjo","Batang",serif;
+  --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-6:24px; --sp-8:32px; --sp-12:48px; --sp-16:64px; --sp-24:96px;
+  --ease:cubic-bezier(.2,.7,.2,1);
 }
 /* 2. Semantic */
-:root{
-  --paper:var(--white); --ground:var(--fir-900); --on-ground:var(--white);
-  --text-strong:var(--fir-900); --text:var(--fir-700); --text-muted:var(--fir-500);
-  --ribbon:var(--berry-600); --ribbon-dark:var(--berry-700); --line:var(--fir-200); --hover:var(--snow);
-}
+:root{--bg:var(--paper-100); --bar-bg:var(--paper-50); --text:var(--ink-700); --text-strong:var(--ink-900); --text-muted:var(--ink-500); --accent:var(--crimson); --accent-dark:var(--crimson-dark); --line:var(--paper-300); --string:var(--brown)}
 /* 3. Component */
-:root{--bar-h:56px; --read-size:17px; --ribbon-w:10px; --tag-w:272px}
+:root{--bar-h:56px; --read-size:17px}
 [data-size="1"]{--read-size:19px}
 [data-size="2"]{--read-size:21px}

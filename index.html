@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>늦게 켜지는 별</title>
 <meta name="description" content="크리스마스에 펼쳐 읽는 이야기.">
-<meta name="theme-color" content="#0f2a20">
+<meta name="theme-color" content="#f6f2eb">
 <meta property="og:type" content="article">
 <meta property="og:title" content="늦게 켜지는 별">
 <meta property="og:description" content="크리스마스에 펼쳐 읽는 이야기.">
@@ -14,29 +14,30 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&display=swap">
-<link rel="stylesheet" href="css/tokens.css?v=2">
-<link rel="stylesheet" href="css/style.css?v=2">
-<noscript><style>html{overflow:auto!important}.landing{position:relative!important;height:100svh}.sheet{display:none}.story{visibility:visible!important}</style></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Grandiflora+One&display=swap">
+<link rel="stylesheet" href="css/tokens.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=3">
+<noscript><style>html{overflow:auto!important}.landing{position:relative!important;height:100svh}.story{visibility:visible!important}</style></noscript>
 </head>
-<!-- 위계: 1 로고 태그(유일한 주 행동) / 2 이어 읽기. 읽는 화면: 1 본문 / 2 사진 / 3 장면 이동·글자 크기 -->
+<!-- 위계: 1 로고(유일한 주 행동) / 2 이어 읽기. 읽는 화면: 1 본문 / 2 사진 / 3 장면 이동·글자 크기 -->
 <body>
 <main>
 <div class="landing">
-  <picture><source media="(max-aspect-ratio:1/1)" srcset="assets/stocking.jpg"><img src="assets/candle.jpg" alt="" fetchpriority="high"></picture>
-  <div class="hang">
-    <div class="string"></div>
-    <a class="tag" href="#story"><span class="logo"><img src="assets/logo.webp?v=2" width="1523" height="1000" alt="Wuthering Heights"></span><strong>늦게 켜지는 별</strong><small>눌러서 펼치기</small></a>
-    <button class="resume" type="button" hidden>읽던 곳부터 이어 읽기</button>
+  <figure class="print a"><img src="assets/glass.jpg" width="1333" height="2000" alt=""><img class="bow" src="assets/bow-red.svg" width="250" height="226" alt=""></figure>
+  <figure class="print b"><img src="assets/stocking.jpg" width="1334" height="2000" alt=""><img class="bow" src="assets/bow-ice.svg" width="250" height="226" alt=""></figure>
+  <picture class="garland"><source media="(min-width:760px)" srcset="assets/garland-wide.svg" width="1440" height="540"><img src="assets/garland-narrow.svg" width="390" height="320" alt=""></picture>
+  <div class="hero">
+    <a class="open" href="#story"><span class="logo"><img src="assets/logo.webp?v=3" width="1523" height="1000" alt="Wuthering Heights"></span><strong>늦게 켜지는 별</strong><small>로고를 누르면 이야기가 펼쳐져요</small></a>
+    <button class="resume link" type="button" hidden>읽던 곳부터 이어 읽기</button>
   </div>
 </div>
-<div class="sheet"></div>
 <div class="story" id="story">
-  <div class="photos" aria-hidden="true"><img src="assets/glass.jpg" data-name="glass" class="on" alt=""><img src="assets/stocking.jpg" data-name="stocking" alt=""><img src="assets/candle.jpg" data-name="candle" alt=""><i class="ribbon"></i></div>
-  <div class="text">
-  <nav class="bar" aria-label="장면 이동"><button type="button" data-leave>닫기</button><ol><li><a href="#s1" aria-label="1번째 장면으로 이동">1</a></li><li><a href="#s2" aria-label="2번째 장면으로 이동">2</a></li><li><a href="#s3" aria-label="3번째 장면으로 이동">3</a></li><li><a href="#s4" aria-label="4번째 장면으로 이동">4</a></li><li><a href="#s5" aria-label="5번째 장면으로 이동">5</a></li><li><a href="#s6" aria-label="6번째 장면으로 이동">6</a></li><li><a href="#s7" aria-label="7번째 장면으로 이동">7</a></li><li><a href="#s8" aria-label="8번째 장면으로 이동">8</a></li><li><a href="#s9" aria-label="덧붙임으로 이동"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 1c1.6 13 3.4 17.600 8 19 3.600 1.200 8 2.400 15 4-7 1.600-11.400 2.800-15 4-4.600 1.400-6.400 6-8 19-1.600-13-3.400-17.600-8-19-3.600-1.200-8-2.400-15-4 7-1.600 11.400-2.800 15-4 4.600-1.400 6.400-6 8-19Z"/></svg></a></li></ol><button type="button" class="size">가</button><i class="ribbon"></i></nav>
+  <img class="side l" src="assets/side-left.svg" width="230" height="720" alt=""><img class="side r" src="assets/side-right.svg" width="230" height="720" alt="">
+  <nav class="bar" aria-label="장면 이동"><button type="button" data-leave>닫기</button><ol><li><a href="#s1" aria-label="1번째 장면으로 이동"><i></i></a></li><li><a href="#s2" aria-label="2번째 장면으로 이동"><i></i></a></li><li><a href="#s3" aria-label="3번째 장면으로 이동"><i></i></a></li><li><a href="#s4" aria-label="4번째 장면으로 이동"><i></i></a></li><li><a href="#s5" aria-label="5번째 장면으로 이동"><i></i></a></li><li><a href="#s6" aria-label="6번째 장면으로 이동"><i></i></a></li><li><a href="#s7" aria-label="7번째 장면으로 이동"><i></i></a></li><li><a href="#s8" aria-label="8번째 장면으로 이동"><i></i></a></li><li><a href="#s9" aria-label="덧붙임으로 이동"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3.9L36.8 20.4L53.2 10.8L43.4 27.3L61.5 32L43.6 36.8L53.3 53.3L36.7 43.3L32 61.7L27.2 43.6L12.1 51.9L20.7 36.7L2.2 32L20.2 27.1L12 12L27.1 20.3Z"/></svg></a></li></ol><button type="button" class="size">가</button></nav>
+  <div class="top wide"><img src="assets/garland-wide.svg" width="1440" height="540" alt=""></div>
+  <div class="top narrow"><img src="assets/garland-narrow.svg" width="390" height="320" alt=""></div>
   <article class="page">
-    <header class="title"><span class="logo"><img src="assets/logo.webp?v=2" width="1523" height="1000" alt=""></span><h1 tabindex="-1">늦게 켜지는 별</h1></header>
+    <header class="title"><span class="logo"><img src="assets/logo.webp?v=3" width="1523" height="1000" alt=""></span><h1 tabindex="-1">늦게 켜지는 별</h1></header>
 <section id="s1" data-bg="glass" aria-label="1번째 장면">
 <p id="p0" class="n">올해 크리스마스는 가히 인생 최악의 크리스마스라고 해도 좋을 것이다. 정작 크리스마스가 되려면 아직 일곱 시간이나 더 남아 있었지만. 우리는 고등학교를 졸업하자마자 주 경계를 넘어 미주리에 둘이 살 집을 구했다. 졸업식 날 받은 꽃다발이 채 시들기도 전, 물러진 꽃대에서 풋내가 가시기도 전의 일이었다. 우리의 첫 보금자리는 퍽 낡고 초라했다. 외벽을 손으로 문지르면 붉은 벽돌 가루가 손금 사이사이에 노을처럼 배었고, 겨울이면 창틀에 성에가 어찌나 두껍게 내려앉는지 아침마다 손톱으로 긁어 하얀 가루를 내는 일이 소소한 유희가 되곤 했다. 윗집에서 물이라도 새는지 침실 천장에는 누런 물얼룩이 하루가 다르게 몸집을 불려 나갔다. 오래된 지도의 빛깔을 닮은 그 얼룩이 꼭 오스트레일리아 대륙 같다고 했던가. 어느 밤, 나란히 누워 좀처럼 오지 않는 잠을 청하던 나는 돌연 네 손목을 붙들어 천장으로 들어 올렸다. 창밖 가로등의 빛이 네 손마디를 희게 적셨다. 네 검지에 내 검지를 포개고는 울퉁불퉁한 해안선을 따라 천천히 남하하다가, 어느 한 지점에 이르러 멈추었다.</p>
 <p id="p1" class="d gap">“매그, 매그. 우리 나중에 이쯤에 가서 살까?”</p>
@@ -129,7 +130,7 @@
 <p id="p88" class="n gap">그의 손이 내 뺨을 감싸 다시금 창가로 고개를 돌려놓았다.</p>
 <p id="p89" class="d gap">“한 번만 더 보고 가지.”</p>
 </section>
-<figure><img src="assets/glass.jpg" width="1333" height="2000" loading="lazy" alt="불 켜진 전나무 가지에 매달린 샴페인 빛 유리알"></figure>
+<figure><img src="assets/glass.jpg" width="1333" height="2000" loading="lazy" alt="불 켜진 전나무 가지에 매달린 샴페인 빛 유리알"><img class="bow" src="assets/bow-red.svg" width="250" height="226" alt=""></figure>
 <section id="s2" data-bg="glass" aria-label="2번째 장면">
 <p id="p90" class="n">돌아오는 길의 바이크는 올 때보다 느렸다. 나는 그 까닭을 추위에 언 손 탓이라 여겼다. 집에 당도했을 때 우리의 뺨은 덜 익은 자두처럼 붉고 딱딱했으며, 손가락은 헬멧의 버클 하나를 푸는 데에도 한참이 걸렸다. 씻는 둥 마는 둥 하고 이불 속으로 뛰어들어 나는 얼음장 같은 발바닥을 그의 종아리에 가져다 붙였다. 매그가 낮게 신음하면서도 다리를 빼지는 않았다.</p>
 <p id="p91" class="n gap">불을 끈 천장에는 대륙 하나가 어슴푸레 떠 있었다. 지난달보다 동쪽 해안이 손가락 한 마디쯤 넓어진 듯했다.</p>
@@ -144,6 +145,7 @@
 <p id="p100" class="d">“물 마셔.”</p>
 <p id="p101" class="n gap">컵은 들려 있지 않았다. 그러나 그 사소한 거짓을 캐묻기에는 이불이 너무 따뜻했고, 돌아온 그가 내 이마의 머리카락을 쓸어 넘기는 손길이 너무 느렸다.</p>
 </section>
+<img class="swag" src="assets/swag-1.svg" width="640" height="150" loading="lazy" alt="">
 <section id="s3" data-bg="glass" aria-label="3번째 장면">
 <p id="p102" class="n">이튿날 아침, 나는 생전 맡아 본 적 없는 향기에 잠에서 깨어났다.</p>
 <p id="p103" class="n">처음에는 매그가 욕실에 새 방향제라도 들여놓았나 생각했다. 이불을 코밑까지 끌어 올리고 몇 번이나 숨을 들이켜 보았다. 서늘하고, 알싸하고, 그 안에 희미하게 단내가 섞인 푸른 향기였다. 눈을 감으면 한 번도 가 본 적 없는 북쪽의 숲이, 눈의 무게를 견디는 검푸른 가지들이 펼쳐질 것 같은 냄새. 간밤에 창문을 열어 두고 잠이 들었나 싶어 손을 뻗어 보니 그가 누워 있어야 할 자리는 이미 싸늘하게 식어 있었다. 그리고 거실에서 무언가 육중한 것이 마룻바닥을 긁으며 끌려가는 소리가 났다.</p>
@@ -276,6 +278,7 @@
 <p id="p230" class="d">“나 오늘 퇴근할 때까지 어떻게 기다리지?”</p>
 <p id="p231" class="n gap">아직 출근조차 하지 않은 참이었다.</p>
 </section>
+<img class="swag" src="assets/swag-3.svg" width="640" height="150" loading="lazy" alt="">
 <section id="s4" data-bg="stocking" aria-label="4번째 장면">
 <p id="p232" class="n">그날 저녁 내가 부린 첫 번째 사치란, 충분히 건너갈 수 있는 횡단보도의 신호를 한 차례 흘려보내는 일이었다. 여섯 시에서 십여 분이나 이른 시각이었다. 행여나 그를 기다리게 할까 싶어 퇴근하자마자 부리나케 집으로 돌아와 옷을 갈아입고, 머리카락을 매만지고, 평소에는 좀처럼 쓰지 않는 향수까지 귀 뒤에 조금씩 묻혀 가며 서둘렀건만. 어찌 된 영문인지 매그는 벌써 건물 밖으로 나와 있었다. 외투 주머니에 양손을 찔러 넣은 채로, 한쪽 발에 비스듬히 체중을 실었다가 이따금 손목시계를 들여다보는 남자. 제 앞을 지나가는 행인들에게 무심한 눈길을 주다가도 저 멀리서 나와 엇비슷한 체구의 사내가 걸어오면 조금쯤 허리를 곧게 펴는 남자. 저러다 내가 아니라는 사실을 깨달으면 도로 어깨를 늘어뜨리겠지. 아니나 다를까. 낯선 사내가 곁을 스쳐 가자 그의 어깨가 눈에 띄게 내려앉았다. 해 질 녘의 푸른 공기 속에서 홀로 붉어진 귓바퀴가 잘 익은 열매처럼 선명했다. 나는 그만 목도리에 입을 묻고 웃고 말았다. 참으로 오랜만에 보는 광경이었다. 나를 만나기 위하여 조금 일찍 집을 나서고, 나를 기다리느라 추운 줄도 모르고, 무수한 사람의 얼굴 사이에서 오직 나와 닮은 구석만을 헤아리고 있을 매그 보의 저 사랑스러운 면면이.</p>
 <p id="p233" class="n">저 애는 내가 없는 자리에서도 저토록 나를 좋아하는구나.</p>
@@ -292,7 +295,7 @@
 <p id="p244" class="n gap">그의 입술 사이로 하얀 입김이 피어올랐다.</p>
 <p id="p245" class="d gap">“나도 구경하고 있었거든.”</p>
 </section>
-<figure><img src="assets/stocking.jpg" width="1334" height="2000" loading="lazy" alt="붉은 양말과 금빛 줄무늬 유리 장식이 걸린 전나무"></figure>
+<figure><img src="assets/stocking.jpg" width="1334" height="2000" loading="lazy" alt="붉은 양말과 금빛 줄무늬 유리 장식이 걸린 전나무"><img class="bow" src="assets/bow-ice.svg" width="250" height="226" alt=""></figure>
 <section id="s5" data-bg="stocking" aria-label="5번째 장면">
 <p id="p246" class="n">마트에 들어선 지 채 삼십 분도 지나지 않아 우리의 카트에는 제법 많은 물건이 실렸다.</p>
 <p id="p247" class="n">새빨간 공단 리본 한 타래와 열두 개들이 유리 장식, 금빛이 도는 작은 방울 여섯 알에, 매그가 직접 고른 작고 푸른 별 하나. 나는 식품 코너에 당도하기까지 벌써 세 번이나 별을 꺼내어 형광등 불빛에 비추어 보았다. 푸른 유리의 안쪽에 잘게 부서진 은박이 들어 있어 조금만 각도를 달리해도 그 안에서 아득한 은하 하나가 흘러갔다. 얼어붙은 밤의 가장 깊은 한 조각을 손바닥만 하게 도려내면 이런 빛깔이 될 것이었다.</p>
@@ -353,6 +356,7 @@
 <p id="p302" class="d">“응?”</p>
 <p id="p303" class="d">“언제부터 입맛이 닮아 버렸나.”</p>
 </section>
+<img class="swag" src="assets/swag-2.svg" width="640" height="150" loading="lazy" alt="">
 <section id="s6" data-bg="stocking" aria-label="6번째 장면">
 <p id="p304" class="n">내가 제법 잘생긴 호박 하나를 골라 품에 안고 돌아왔을 때, 매그의 손에는 기다란 포도주 한 병이 들려 있었다. 짙푸른 유리병의 목을 감싼 자줏빛 포일과 낡은 양피지 빛깔의 라벨. 그 위에 금박으로 새겨진 두 마리의 작은 새. 형광등 아래에서도 병 속의 어둠은 조금도 묽어지지 않았고, 다만 어깨 부근에 가느다란 보랏빛 테를 두르고 있었다. 단번에 알아볼 수 있었다.</p>
 <p id="p305" class="d gap">“매그! 그거 내가 사 주려고 했는데.”</p>
@@ -362,6 +366,7 @@
 <p id="p309" class="n gap">그는 내 품에서 호박을 받아 카트에 내려놓고, 혹여나 굴러다니다 유리 장식을 깨뜨리는 일이 없도록 포도주 병을 제 외투로 곱게 감싸 그 옆에 뉘었다. 그 포도주가 하마터면 딸기 케이크 한 판이 될 뻔했다는 사정을 알게 된 것은 그로부터도 한참이나 뒤의 일이었다. 그날의 매그는 오직 내게 먹이고 싶어 한 달여간 눈여겨보았던 케이크를 두고, 고작 제 손으로 구워 주겠다는 파이 한 조각에 저토록 신이 나서 카트를 밀고 달아나는 애인의 뒷모습을 바라보며 잠시 허탈해했다고 한다. 그러고는 케이크를 사는 데 쓰려고 했던 돈을 고스란히 들고 주류 코너로 향했다고. 기왕이면 둘이서 오래도록 아껴 마실 수 있는 것으로.</p>
 <p id="p310" class="n">우리의 카트가 천천히 앞으로 나아갔다. 딸랑, 딸랑. 자동문이 열릴 적마다 밀려드는 찬 공기에는 누군가의 향수와 눈 냄새가 섞여 있었다. 사방이 온통 분주한 성탄절 저녁의 마트 한복판에서, 나는 벌써부터 그가 마시고 난 자리에 입술을 포개어 맛볼 포도주의 달콤함을 생각하고 있었다.</p>
 </section>
+<img class="swag" src="assets/swag-4.svg" width="640" height="150" loading="lazy" alt="">
 <section id="s7" data-bg="candle" aria-label="7번째 장면">
 <p id="p311" class="n">집에 돌아와 외투를 벗는 순간, 열쇠를 내려놓던 매그의 손이 허공에서 멎었다. 얇은 흰 셔츠의 깃 아래로, 내가 거울 앞에서 세 번을 고쳐 맨 녹색 리본이 두 가닥의 꼬리를 늘어뜨리고 있었다. 그의 시선이 한쪽 가닥을 따라 천천히 흘러내렸다. 장갑을 벗은 손가락이 그 끝을 집어 올리려는 찰나, 나는 그의 손등을 찰싹 때렸다.</p>
 <p id="p312" class="d gap">“식사가 먼저야, 손님.”</p>
@@ -374,7 +379,7 @@
 <p id="p319" class="n gap">쫓겨난 나는 전나무 앞에 무릎을 꿇고 앉았다. 붉은 리본은 가지가 휘지 않도록 좁게 잘라 느슨히 묶었다. 유리알 열두 개는 튼튼한 가지를 골라 하나씩 걸었고, 금빛 방울 여섯 알은 창 쪽과 소파 쪽에 사이좋게 셋씩 나누어 주었다. 방울을 달 때마다 어린 나무가 간지럼을 타듯 몸을 떨었다. 딸랑. 그 소리에 부엌의 매그가 매번 고개를 돌렸다.</p>
 <p id="p320" class="n">마지막으로 남은 것은 별이었다. 나는 상자를 열어 그에게 내밀었다. 매그는 손을 두 번이나 행주에 닦고서야 푸른 유리를 집어 들었다. 선 채로도 충분히 닿을 나무 앞에 그는 굳이 한쪽 무릎을 꿇었다. 가느다란 우듬지가 별의 무게에 잠시 고개를 숙였다가, 이내 제 힘으로 천천히 일어섰다. 그는 손을 거두지 못하고 그 모습을 끝까지 지켜보았다. 무언가를 맹세하는 사람처럼 진지한 옆얼굴이어서, 나는 감자를 으깨는 일도 잊고 문틀에 기대어 한참이나 그를 구경했다.</p>
 </section>
-<figure><img src="assets/candle.jpg" width="2000" height="1333" loading="lazy" alt="흰 양초가 켜진 촛대와 붉은 장식을 단 크리스마스트리"></figure>
+<figure class=wide><img src="assets/candle.jpg" width="2000" height="1333" loading="lazy" alt="흰 양초가 켜진 촛대와 붉은 장식을 단 크리스마스트리"><img class="bow" src="assets/bow-red.svg" width="250" height="226" alt=""></figure>
 <section id="s8" data-bg="candle" aria-label="8번째 장면">
 <p id="p321" class="n">그날 밤 아홉 시를 조금 넘긴 시각, 매그 보와 오즈 누벨의 이름으로 예약해 둔 창가의 자리에 비로소 두 사람의 손님이 무사히 착석하였다. 당초 예정했던 시각보다 한 시간가량 지체되기는 하였으나 다행히도 누락된 사람은 없었다. 우리의 저녁 식사는 제법 근사했다. 뜨거운 버터를 몇 번이고 끼얹어 가며 구운 소고기는 겉이 먹음직스럽게 갈색으로 그을려 있었고, 칼을 비스듬히 밀어 넣어 가르면 그 안에 수줍게 감추어 두었던 장밋빛 속살과 함께 맑은 육즙이 배어 나왔다. 생크림을 아낌없이 넣어 으깬 감자 위에는 오목하게 홈을 내어 고기를 굽고 남은 버터를 조금 부어 주었더니, 작은 분지에 금빛 호수가 고였다. 구운 마늘과 로즈메리 한 줄기를 곁들여 내어 놓으니 어지간한 레스토랑에 견주어도 손색이 없을 만한 모양새였다. 거실의 전등은 모두 꺼 두었다.</p>
 <p id="p322" class="n">식탁 위에는 빈 유리병에 꽂아 둔 새하얀 양초 두 자루가, 창가에는 우리가 정성껏 치장해 준 어린 전나무 한 그루가 저마다의 빛을 밝혔다. 매그가 골라 준 푸른 별은 기대했던 것보다 훨씬 아름다웠다. 전구 하나를 별의 빈 속에 밀어 넣어 주었더니 유리의 굴곡을 따라 잘게 갈라진 푸른빛이 천장 가득 아롱거렸다. 촛농은 병목을 타고 느리게 흘러 희고 둥근 마디를 겹겹이 쌓았고, 매그의 뺨 위에서는 푸른빛과 금빛이 번갈아 자리를 바꾸었다. 바깥에서 불어오는 바람에 창문이 덜컹거릴 때면 별이 조금씩 흔들리고, 덩달아 천장에 맺힌 수십 개의 물비늘이 일렁였다.</p>
@@ -654,6 +659,7 @@
 <p id="p596" class="n gap">그가 부스스한 머리로 내 턱 아래를 몇 번이고 문질러 왔다. 간지러워 웃으며 몸을 움츠리자 그 틈을 비집고 들어와, 헐렁한 맨투맨의 목둘레를 조금 끌어 내려 드러난 어깨에 얼굴을 깊숙이 묻었다. 내가 늘 그의 가슴팍에 머리를 기대어 놓던 자리보다 조금 더 위였다. 이래서야 내일은 이 옷의 어느 구석에서 누구의 냄새가 난들 조금도 이상할 일이 없겠구나. 나른한 취기 속에서 실없이 그런 생각을 하고 있을 때, 어깨에 닿은 입술이 부드럽게 움직였다.</p>
 <p id="p597" class="d gap">“ㅡ메리 크리스마스.”</p>
 </section>
+<img class="swag" src="assets/swag-2.svg" width="640" height="150" loading="lazy" alt="">
 <section id="s9" data-bg="glass" aria-label="덧붙임">
 <h2>덧붙임. 늦게 켜지는 것들에 관하여.</h2>
 <p id="p598" class="n gap">바다가 있는 마을의 십이월은 뜨겁다. 처음 몇 해 동안 나는 그 사실에 좀처럼 적응하지 못했다. 반소매 차림의 산타클로스라니. 모래 위에 세워 둔 눈사람 모양의 풍선이라니. 매그는 순록의 생태에 이어 산타의 복장에 관해서도 편지를 써 보내라고 했다. 노란 벽돌집은 우리가 상상했던 것보다 조금 작았다. 계단은 세 번째 칸에서 삐걱거렸고, 뒷문은 힘주어 밀지 않으면 닫히지 않았다. 그래도 침실은 이층이었고, 창에는 얇고 새하얀 커튼이 달려 있었다. 오후가 되면 바닷바람을 한껏 머금은 천이 침대 위까지 둥글게 부풀었다가, 긴 한숨처럼 가라앉았다. 그해 크리스마스 오후, 나는 침대에 누워 잠결에 발소리를 들었다. 눈을 떠 보니 마룻바닥에 모래 발자국이 점점이 찍혀 있었다. 언젠가 우리 집 현관에서 거실 창가까지 흩어져 있던 솔잎과 흙 부스러기처럼.</p>
@@ -674,10 +680,9 @@
 <p id="p613" class="n gap">창밖에서 파도가 한 번 길게 부서졌다. 몇 해나 늦게 도착한 대답이었다. 나는 그 대답이 유독 마음에 들었다. 다른 말들이 모두 제 몫을 다하고 나서야 뒤늦게 눈을 뜨는 게, 꼭 누구를 닮아서.</p>
 </section>
   </article>
-  <footer class="end"><p>메리 크리스마스</p><button type="button" data-leave>처음으로 돌아가기</button></footer>
-  </div>
+  <footer class="end"><img src="assets/bow-red.svg" width="250" height="226" alt=""><p>메리 크리스마스</p><button type="button" class="link" data-leave>처음으로 돌아가기</button></footer>
 </div>
 </main>
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>
