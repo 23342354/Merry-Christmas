@@ -1,17 +1,17 @@
-/* 1. Primitive: 가랜드와 로고에서 온 색 */
+/* 1. Primitive: 로고(하늘·세이지·먹)와 크리스마스 일러스트(빨강·금·초록)에서 온 색 */
 @font-face{font-family:"April16th Promise";src:url("../assets/April16thTTF-Promise.ttf") format("truetype");font-display:swap}
 :root{
   --paper-50:#fbf9f5; --paper-100:#f6f2eb; --paper-300:#ddd4c6;
-  --ink-900:#33211d; --ink-700:#4d3a34; --ink-500:#786259;
-  --crimson:#a50b1e; --crimson-dark:#7a0817; --pink:#f2b8b6; --ice:#cddaf0; --peri:#9195c7;
-  --olive:#7d7b3d; --green:#203417; --brown:#784a33; --tan:#c98f6b;
+  --ink-900:#2b2c2d; --ink-700:#434547; --ink-500:#666a6d;
+  --red:#b3222b; --red-dark:#7f151d; --sage:#c3d2bf; --sage-dark:#94ab92; --ice:#c6d6ea; --blue:#7693ca;
+  --slate:#5a656d; --green:#2f4a3a; --umber:#4f4739; --gold:#bd9450;
   --font-title:"April16th Promise","Gowun Batang",serif;
   --font-body:"Gowun Batang","Nanum Myeongjo","Batang",serif;
   --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-6:24px; --sp-8:32px; --sp-12:48px; --sp-16:64px; --sp-24:96px;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 /* 2. Semantic */
-:root{--bg:var(--paper-100); --bar-bg:var(--paper-50); --text:var(--ink-700); --text-strong:var(--ink-900); --text-muted:var(--ink-500); --accent:var(--crimson); --accent-dark:var(--crimson-dark); --line:var(--paper-300); --string:var(--brown)}
+:root{--bg:var(--paper-100); --bar-bg:var(--paper-50); --text:var(--ink-700); --text-strong:var(--ink-900); --text-muted:var(--ink-500); --accent:var(--red); --accent-dark:var(--red-dark); --line:var(--paper-300); --string:var(--umber)}
 /* 3. Component */
 :root{--bar-h:56px; --read-size:17px}
 [data-size="1"]{--read-size:19px}
