@@ -25,7 +25,7 @@ const open=target=>{
   if(root.dataset.view==='opening'){show(target);return}
   history.pushState({opened:true},'','#story');
   root.dataset.view='opening';
-  timer=setTimeout(()=>show(target),calm.matches?0:720);
+  timer=setTimeout(()=>show(target),calm.matches?0:1050);
 };
 const leave=()=>{if(history.state?.opened)history.back(); else{history.replaceState(null,'',location.pathname+location.search);close()}};
 const sync=()=>{const h=location.hash.slice(1); if(!h){close();return} show(h==='story'?null:document.getElementById(h))};
@@ -41,6 +41,7 @@ const track=()=>{
   queued=false;
   if(root.dataset.view!=='story')return;
   const p=scrollY/Math.max(1,root.scrollHeight-innerHeight);
+  story.classList.toggle('past',scrollY>innerWidth*.36);
   let now=0; scenes.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.45)now=i});
   links.forEach((a,i)=>{a.parentNode.classList.toggle('on',i<=now); i===now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
   let lo=0,hi=paras.length-1; while(lo<hi){const m=(lo+hi)>>1; if(paras[m].getBoundingClientRect().bottom>70)hi=m; else lo=m+1}
