@@ -1,0 +1,31 @@
+/* 1. Primitive: 1번 레퍼런스(밤 창문)와 로고에서 뽑은 원색 */
+:root{
+  --night-950:#120a0b; --night-900:#1b1010; --night-800:#2a1816; --night-700:#43261f;
+  --cream-50:#fff4da; --cream-100:#fdeec6; --cream-200:#e9d6b2; --cream-300:#c9ae88;
+  --amber-400:#f3b34c; --amber-200:#ffe2a0;
+  --berry-600:#8d1f22;
+  --star-300:#a9ccff; --star-500:#5b86d6;
+
+  --font-latin:"Mountains of Christmas","Gowun Batang",serif;
+  --font-title:"Diphylleia","Gowun Batang",serif;
+  --font-body:"Gowun Batang","Nanum Myeongjo","Batang",serif;
+
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-6:24px; --sp-8:32px;
+  --sp-12:48px; --sp-16:64px; --sp-24:96px; --sp-32:128px;
+  --ease-out:cubic-bezier(.2,.7,.2,1); --ease-in:cubic-bezier(.6,0,.85,.3);
+  --fast:200ms; --slow:900ms;
+}
+/* 2. Semantic */
+:root{
+  --bg:var(--night-950); --surface:var(--night-900); --wood:var(--night-950); --wood-edge:var(--night-700);
+  --text-strong:var(--cream-50); --text:var(--cream-200); --text-muted:var(--cream-300);
+  --light:var(--amber-400); --light-core:var(--amber-200); --star:var(--star-300); --star-deep:var(--star-500);
+  --bulb-off:var(--night-700); --line:var(--night-700); --focus:var(--star-300);
+}
+/* 3. Component */
+:root{
+  --bar:clamp(8px,1.1vw,16px); --frame:clamp(12px,2.2vw,34px);
+  --bar-h:56px; --read-size:17px; --read-width:36em;
+}
+[data-size="1"]{--read-size:19px}
+[data-size="2"]{--read-size:21px}
