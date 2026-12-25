@@ -1,10 +1,10 @@
-/* 1. Primitive: 로고(하늘·세이지·먹)와 크리스마스 일러스트(빨강·금·초록)에서 온 색 */
+/* 1. Primitive: 빨강이 중심, 샴페인 골드가 받치고 초록과 로고의 하늘색은 포인트 */
 @font-face{font-family:"April16th Promise";src:url("../assets/April16thTTF-Promise.ttf") format("truetype");font-display:swap}
 :root{
   --paper-50:#fbf9f5; --paper-100:#f6f2eb; --paper-300:#ddd4c6;
   --ink-900:#2b2c2d; --ink-700:#434547; --ink-500:#666a6d;
-  --red:#b3222b; --red-dark:#7f151d; --sage:#c3d2bf; --sage-dark:#94ab92; --ice:#c6d6ea; --blue:#7693ca;
-  --slate:#5a656d; --green:#2f4a3a; --umber:#4f4739; --gold:#bd9450;
+  --red:#a31a24; --red-dark:#74101a; --champagne:#d2b888; --blue:#95b3d6;
+  --green:#2f4a3a; --umber:#4f4739; --gold:#bd9450;
   --font-title:"April16th Promise","Gowun Batang",serif;
   --font-body:"Gowun Batang","Nanum Myeongjo","Batang",serif;
   --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-6:24px; --sp-8:32px; --sp-12:48px; --sp-16:64px; --sp-24:96px;

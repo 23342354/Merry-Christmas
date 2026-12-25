@@ -58,8 +58,7 @@ h1:focus{outline:none}
 .bar li:nth-child(odd) i{transform:rotate(-14deg)}
 .bar li a:hover i,.bar li a[aria-current] i{transform:scale(1.35)}
 .bar li.on i{border-color:var(--c);background:var(--c)}
-.bar li:nth-child(1){--c:var(--sage-dark)}.bar li:nth-child(2){--c:var(--blue)}.bar li:nth-child(3){--c:var(--red)}.bar li:nth-child(4){--c:var(--gold)}
-.bar li:nth-child(5){--c:var(--ice)}.bar li:nth-child(6){--c:var(--green)}.bar li:nth-child(7){--c:var(--slate)}.bar li:nth-child(8){--c:var(--umber)}
+.bar li{--c:var(--red)}.bar li:nth-child(3n+2){--c:var(--champagne)}.bar li:nth-child(3){--c:var(--blue)}.bar li:nth-child(6){--c:var(--green)}
 .bar li svg{width:26px;height:26px;fill:var(--bar-bg);stroke:var(--string);stroke-width:3;transition:fill 400ms,transform 200ms}
 .bar li.on svg{fill:var(--red);stroke:var(--red)}
 .bar li a:hover svg{transform:scale(1.15)}
